@@ -1,0 +1,54 @@
+---
+schemaId: urn:gala:schema:content-frontmatter:2.0.0
+schemaVersion: '2.0.0'
+id: 01a2a424-ff2a-7aab-a114-85db42c43b5b
+kind: article
+title: "Max & Mallow: The Stuck Toy"
+language: en-US
+authors:
+  - 01a2a1db-2f4e-7561-a90d-170c83bbd385
+tags:
+  - bedtime story
+  - max and mallow
+status: published
+createdAt: '2026-12-23T18:23:37.840Z'
+publishedAt: '2026-12-23T18:27:09.894Z'
+slug: max-mallow-the-stuck-toy
+redirects: []
+extensions: {}
+---
+Max threw Rusty, Mallow's teddy bear, across the yard for him to fetch. The wind caught Rusty mid-air and whooshed him straight up into the tallest oak tree, where he wedged between two branches way too high to reach.
+
+Mallow whimpered and pressed against Max's leg.
+
+"Don't worry," Max said. Plan 1: he jumped as high as he could. Rusty didn't budge. Plan 2: he grabbed a rake and poked at him. Too short. Plan 3: he stacked sticks into a long pole and leaned it against the trunk. The whole thing toppled over, and Mallow yelped and hid behind the shed.
+
+Max sat in the dirt with his arms crossed.
+
+Zee appeared, licking a popsicle. "Whatcha doing?"
+
+"Nothing. It's fine," Max said, even though it wasn't.
+
+Zee squinted at the tree. "My mom has a rope ladder in the garage. I could—"
+
+"I don't need a rope ladder," Max said fast.
+
+Zee shrugged and left.
+
+Plan 4: Max threw acorns to knock Rusty down. One bounced off a branch and bonked Max right on the head. Plan 5: he dragged over the garden hose and sprayed it up. The water just fell back down and soaked his shoes. Mallow thought the hose was attacking and bolted across the yard.
+
+Max sat back down. His arms hurt. Rusty was still up there.
+
+He walked to Zee's house.
+
+"I need your rope ladder idea," he said.
+
+Zee grinned. "Yeah, you do."
+
+Five minutes later, with Zee steadying the ladder, Max climbed up and grabbed Rusty. Mallow's tail wagged so hard he fell over.
+
+Max opened his notebook and wrote: Plan 1 (Tomorrow): Ask for help first.
+
+Mallow fell asleep on Max's feet, Rusty tucked under his chin.
+
+Watch and listen: https://youtu.be/CY1jZGjs8-M
