@@ -4,7 +4,7 @@ schemaVersion: '2.0.0'
 id: 01a2ac06-54a8-7bd4-b23e-f208aa81587f
 kind: article
 title: "Max & Mallow: The Wrapped-Up Mix-Up"
-description: A gentle bedtime story
+description: Max wraps the perfect Christmas present. Then Pip wraps it again, and again, and again. A funny bedtime story about letting a little sister help.
 language: en-US
 authors:
   - 01a2a1db-2f4e-7561-a90d-170c83bbd385
@@ -14,6 +14,7 @@ tags:
 status: published
 createdAt: '2026-12-25T07:07:05.801Z'
 publishedAt: '2026-12-25T07:07:25.028Z'
+updatedAt: '2026-12-27T10:12:32.185Z'
 slug: max-mallow-the-wrapped-up-mix-up
 redirects: []
 extensions: {}
