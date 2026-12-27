@@ -9,6 +9,7 @@
   "defaultLanguage": "en-US",
   "authors": ["gala/authors/placeholder-author.json"],
   "socialLinks": [],
+  "defaultImageRef": "assets/brand/social-image-d48c6967.png",
   "policies": {
     "terms": { "title": "Terms", "body": "gala/theme-pages/terms.md" },
     "privacy": { "title": "Privacy", "body": "gala/theme-pages/privacy.md" }
