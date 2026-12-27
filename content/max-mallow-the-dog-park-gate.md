@@ -4,7 +4,7 @@ schemaVersion: '2.0.0'
 id: 01a2b168-e8ee-7e81-aebe-f134b5658aa8
 kind: article
 title: "Max & Mallow: The Dog Park Gate"
-description: A gentle bedtime story
+description: Mallow is too scared to go into the new dog park. Then he hears a little dog inside who is even more scared. A gentle bedtime story about being brave.
 language: en-US
 authors:
   - 01a2a1db-2f4e-7561-a90d-170c83bbd385
@@ -14,6 +14,7 @@ tags:
 status: published
 createdAt: '2026-12-26T08:12:52.367Z'
 publishedAt: '2026-12-26T08:13:14.750Z'
+updatedAt: '2026-12-27T10:12:15.883Z'
 slug: max-mallow-the-dog-park-gate
 redirects: []
 extensions: {}
