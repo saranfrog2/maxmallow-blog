@@ -4,7 +4,7 @@ schemaVersion: '2.0.0'
 id: 01a2b4e7-06d5-7d78-9a11-7ade7dc5e8df
 kind: article
 title: "Max & Mallow: Mind Your Manners"
-description: A gentle bedtime story
+description: Max has lovely manners for the new neighbor, but not for his little sister Pip. Then Pip uses his own words on him. A gentle story about kindness at home.
 language: en-US
 authors:
   - 01a2a1db-2f4e-7561-a90d-170c83bbd385
@@ -14,6 +14,7 @@ tags:
 status: published
 createdAt: '2026-12-27T00:29:29.210Z'
 publishedAt: '2026-12-27T00:29:52.134Z'
+updatedAt: '2026-12-27T10:11:58.090Z'
 slug: max-mallow-mind-your-manners
 redirects: []
 extensions: {}
