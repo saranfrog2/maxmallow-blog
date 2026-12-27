@@ -2,10 +2,12 @@
   "schemaId": "urn:gala:schema:author:2.0.0",
   "schemaVersion": "2.0.0",
   "id": "01a2a1db-2f4e-7561-a90d-170c83bbd385",
-  "displayName": "saranfrog2",
-  "biography": "",
+  "displayName": "MaxMallow",
+  "biography": "Max is seven and has a plan for everything. Mallow is scared of nearly everything, and comes along anyway. MaxMallow makes two-minute picture-book stories for kids.",
   "links": [],
   "localized": [],
-  "extensions": {},
+  "extensions": {
+    "com.galascribe.former-names": ["saranfrog2"]
+  },
   "avatarRef": "assets/authors/01a2a1db-2f4e-7561-a90d-170c83bbd385-7f72c7eb.png"
 }
