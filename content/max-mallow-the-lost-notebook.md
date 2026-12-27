@@ -4,7 +4,7 @@ schemaVersion: '2.0.0'
 id: 01a2aa2e-ae8d-7638-ad0e-c738f4f294b1
 kind: article
 title: "Max & Mallow: The Lost Notebook"
-description: A gentle bedtime story
+description: Max loses the notebook with all his plans in it, and can't find it anywhere. Then he asks the new kid for help. A bedtime story about making a friend.
 language: en-US
 authors:
   - 01a2a1db-2f4e-7561-a90d-170c83bbd385
@@ -14,6 +14,7 @@ tags:
 status: published
 createdAt: '2026-12-24T22:31:55.829Z'
 publishedAt: '2026-12-24T22:32:15.980Z'
+updatedAt: '2026-12-27T10:13:13.847Z'
 slug: max-mallow-the-lost-notebook
 redirects: []
 extensions: {}
