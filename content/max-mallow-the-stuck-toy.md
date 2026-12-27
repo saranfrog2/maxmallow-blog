@@ -4,7 +4,7 @@ schemaVersion: '2.0.0'
 id: 01a2a424-ff2a-7aab-a114-85db42c43b5b
 kind: article
 title: "Max & Mallow: The Stuck Toy"
-description: A gentle bedtime story about asking for help
+description: Mallow's teddy bear is stuck high in a tree, and none of Max's plans can reach it. A gentle bedtime story about asking for help.
 language: en-US
 authors:
   - 01a2a1db-2f4e-7561-a90d-170c83bbd385
@@ -14,7 +14,7 @@ tags:
 status: published
 createdAt: '2026-12-23T18:23:37.840Z'
 publishedAt: '2026-12-23T18:27:09.894Z'
-updatedAt: '2026-12-23T18:31:22.532Z'
+updatedAt: '2026-12-27T22:40:00.000Z'
 slug: max-mallow-the-stuck-toy
 redirects: []
 extensions: {}

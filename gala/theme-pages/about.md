@@ -16,7 +16,8 @@ redirects: []
 extensions: {}
 ---
 
-maxmallow is written by saranfrog2.
+Max is seven and has a plan for everything. Mallow is his fluffy dog, who is
+scared of nearly everything and comes along anyway.
 
-It is created and published with Galascribe, while its Markdown content and
-publication settings remain in this repository.
+We make two-minute picture-book stories about them, to read here or watch on
+[YouTube](https://www.youtube.com/@MaxMallowEn).
